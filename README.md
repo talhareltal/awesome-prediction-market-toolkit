@@ -30,7 +30,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
-| [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
+| [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 9 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 18 |
 | [💸 Leverage, Lending & Yield](#leverage-lending--yield) | borrow against, lever up, or earn yield on positions. | 2 |
 | [☠️ No Longer Maintained](#no-longer-maintained) | tools that used to be here, now dead or abandoned. | 2 |
@@ -522,6 +522,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free public beta until Dec 9, 2026; beta users keep a free lifetime license.
   - **Phase:** public beta.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[Whale Receipts](https://whalereceipts.com/)**: Logs every $5K+ Polymarket trade with the trader's all-time P&L and how their past big trades settled.
+  Read-only, no wallet connection. Scores what copying a wallet would have made at the price you could actually get.
+  - **Best for:** checking a whale's real track record before following one of their trades.
+  - **Team:** not publicly listed. Independent solo project.
+  - **Pricing:** free site and delayed alerts; Premium $5/mo; JSON API $29/mo.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
