@@ -668,6 +668,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[Tereno](https://www.tereno.xyz/docs/mcp)**: Pre-trade verification API and hosted MCP server that checks Kalshi and Polymarket settlement rules, early-close clauses, UMA oracle dispute risk, and cross-venue rule differences before a trade.
+  Read-only; does not execute trades or estimate outcome probabilities.
+  - **Best for:** checking settlement rules and cross-venue rule differences between Kalshi and Polymarket before trading.
+  - **Team:** not publicly listed.
+  - **Pricing:** 1 free check a day; paid per call ($0.05 cold, $0.01 cached) via x402 (USDC on Base) or prepaid API keys.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
