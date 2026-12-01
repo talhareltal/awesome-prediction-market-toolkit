@@ -320,6 +320,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Veriql Forecast](https://forecast.veriql.app/)**: Public 8-hour and 24-hour price ranges for BTC, ETH, SOL, XRP and NEAR (gold and silver in beta), with the chance each level (±1%, ±2% and up) is touched before the window ends or ends beyond it, through a free JSON API.
+  Forecasts are hash-chained and RFC 3161 time-stamped about three times a day, then scored; a [public mirror](https://github.com/josephtossi/veriql-forecast-record) copies the chain every 6 hours. Young record: started Nov 2026.
+  - **Best for:** a model's touch and end-beyond odds to set against "BTC above $X" or "reach $X" markets.
+  - **Team:** Veriql (submitted by its developer); names not publicly listed.
+  - **Pricing:** the forecast API and the record are free; this entry covers those only.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
