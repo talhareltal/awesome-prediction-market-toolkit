@@ -140,7 +140,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   Lets users browse traders and compare public performance data before deciding whom to follow.
   - **Best for:** researching public wallet performance before following or copying a trader.
   - **Team:** Sebastian Legarraga (owner/operator).
-  - **Pricing:** browsing and analytics are free; copied taker orders carry a 0.5% builder fee, with no subscription or performance fee.
+  - **Pricing:** no subscription or performance fee; copied orders carry a builder fee of 1% on taker fills and 0.5% on maker fills (since Oct 2026).
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
