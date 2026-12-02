@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 78 (+2 since last update) | 8 | 39 (+2 since last update) | 1,274 |
+| 79 (+3 since last update) | 8 | 39 (+2 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -31,7 +31,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
 | [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
-| [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 18 |
+| [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 19 |
 | [💸 Leverage, Lending & Yield](#leverage-lending--yield) | borrow against, lever up, or earn yield on positions. | 2 |
 | [☠️ No Longer Maintained](#no-longer-maintained) | tools that used to be here, now dead or abandoned. | 2 |
 
@@ -668,6 +668,12 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[18btc Odds Board](https://18btc.cc/tool/odds-board)**: Free read-only ladder of Polymarket's daily BTC and ETH above/below markets: implied probability of settling above each price level, current price position and implied median, plus the top 10 crypto events by 24h volume. No signup, no trading entry; data from Polymarket's public Gamma API, refreshed about every 10 minutes.
+  - **Best for:** seeing at a glance what the market is pricing for today's BTC/ETH close before the day starts.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Nov 2026 — **Reviewed:** Nov 2026
 [↑ Back to top](#top)
 
 ---
