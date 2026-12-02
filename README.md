@@ -668,6 +668,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[PaperPicks](https://paperpicks.app/)**: Free iPhone app for paper trading sports, politics, economics and crypto event contracts at live Kalshi prices, on a $100 simulated bankroll, with positions settling when the real markets resolve.
+  Simulated only: nothing is wagered or withdrawable, and paper fills pay no exchange fees, so results run better than real trading would.
+  - **Best for:** practising position sizing on live event-contract prices before funding an exchange account.
+  - **Team:** Omolewa LLC (seller on the [App Store listing](https://apps.apple.com/app/id6755141480)).
+  - **Pricing:** free; optional in-app purchases add simulated paper money, which has no cash value.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
