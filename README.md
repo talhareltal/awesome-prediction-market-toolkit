@@ -26,7 +26,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | Category | What it covers | Tools |
 |---|---|---|
 | [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 8 |
-| [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 7 |
+| [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 8 |
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
@@ -167,6 +167,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free tier (paper and live, limited daily runs); [Pro $20/mo](https://windmill.markets/pricing).
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
+
+- **[Langbot](https://langbot.ai/)**: Describe a Kalshi strategy to Claude, Cursor or Codex; Langbot tests it on recorded Kalshi order books with Kalshi's fees and 250 ms / 2 s / 5 s delays, runs it on paper, then live on your own Kalshi account.
+  Never holds funds; live bots run under limits you set (daily loss stop, largest order, orders per minute, kill switch). Every report card starts at "no edge".
+  - **Best for:** testing a Kalshi rule with real fees and delays before any money moves, from an AI coding assistant.
+  - **Team:** Raj Thaker (founder).
+  - **Pricing:** free tier; Pro $29/mo; no per-trade fees.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
