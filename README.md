@@ -104,6 +104,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Polymarket & Kalshi Odds API (Apify)](https://apify.com/sequined_lacework/polymarket-kalshi-arbitrage)**: Pay-per-use API that returns Polymarket and Kalshi markets in one schema (probability, best bid/ask, top-3 order book depth, 24h volume) and matches the same events across both venues with the price gap in points.
+  Read-only data: it flags gaps where YES on one venue plus NO on the other costs under $0.98, but does not trade; fees and resolution rules differ.
+  - **Best for:** developers and AI agents that need normalized cross-venue odds and depth via API, n8n or MCP.
+  - **Team:** solo developer (sequined_lacework on Apify).
+  - **Pricing:** $0.02 per run + $0.0015 per market returned ([pricing](https://apify.com/sequined_lacework/polymarket-kalshi-arbitrage)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+  
 [↑ Back to top](#top)
 
 ---
