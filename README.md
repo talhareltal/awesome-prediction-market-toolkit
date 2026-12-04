@@ -320,6 +320,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[PolyEdge Calc](https://vutantai95.github.io/paydesk-tools/tools/polyedge/)**: Client-side calculator and [MIT Python CLI](https://github.com/vutantai95/polyedge-cli) for Polymarket and Kalshi binary EV, slippage-adjusted fractional Kelly sizing, Dutch-Book arbitrage, and cross-venue spread checks.
+  Read-only and zero-custody: runs locally in the browser or terminal with no wallet connection or live order execution.
+  - **Best for:** sizing binary and multi-outcome positions with Kelly/EV math and comparing Polymarket vs. Kalshi spreads offline.
+  - **Team:** PayDesk Studio (independent).
+  - **Pricing:** free web calculator and MIT CLI; optional $3 USDT lifetime Pro unlock for unlimited trade journal and CSV export.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
