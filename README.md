@@ -167,6 +167,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free tier (paper and live, limited daily runs); [Pro $20/mo](https://windmill.markets/pricing).
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
+- **[DexTrading](https://dextrading.com/predictions/top-wallets)**: Automatic copy trading of Solana prediction-market wallets, one wallet or a group: a group copy makes a prediction only when the number of its 2–5 wallets you set take the same side before the event starts.
+  Copies run from a predictions wallet DexTrading holds for your account (withdrawable any time); stop loss and take profit are optional, and the free AI Copilot answers questions on open markets and prediction wallets.
+  - **Best for:** copying only the predictions several wallets agree on, instead of every bet one wallet makes.
+  - **Team:** not publicly listed.
+  - **Pricing:** no subscription; 2% per copied prediction plus the market's fee; Copilot free, paid AI pay as you go.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
