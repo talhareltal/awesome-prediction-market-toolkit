@@ -144,6 +144,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
+- **[Polycool](https://polycoolapp.com/)**: Mobile app for iOS, Android and Telegram that copies any Polymarket trader or wallet automatically, with fixed or proportional sizing, a slippage guard, price-range filters and auto-exit.
+  Non-custodial wallet, withdraw anytime; a Smart Feed shows what verified winning traders buy in real time.
+  - **Best for:** copying a Polymarket wallet from your phone without running a bot.
+  - **Team:** not publicly listed.
+  - **Pricing:** free app; 1% per trade, no subscription.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 - **[PolyBot](https://polybot.trading/)**: Telegram-native, self-custodial Polymarket trading bot that ranks smart wallets by copyability and copies them through your own Safe.
   Sizing, price and category filters, daily and per-position caps, and stop-loss, take-profit and trailing-stop controls.
   - **Best for:** finding wallets worth copying and automating the trade without leaving Telegram.
