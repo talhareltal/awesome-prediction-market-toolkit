@@ -104,6 +104,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Prow](https://prowdex.com/predictions)**: Non-custodial app with Polymarket, predict.fun and Hyperliquid prediction markets in one feed, each venue's price for the same event, and bets placed from your own account on each venue.
+  Also trades perps on Hyperliquid, Aster and Lighter. Bets carry market risk.
+  - **Best for:** comparing one event across three venues and betting where the price is better.
+  - **Team:** not publicly listed.
+  - **Pricing:** free to use; 0% Prow fee on bets until Dec 31, 2026, then 1% (none on predict.fun). Venue fees apply.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
