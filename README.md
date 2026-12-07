@@ -668,6 +668,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check)**: Read-only Python CLI (stdlib only, no wallet or API keys) that audits Polymarket LP reward pools for the `<$1/day` 00:00 UTC payout cliff, `rewardsMinSize` hikes (`scoring=false`), and 72h spread volatility.
+  Computes minimum bankroll (`MINBK$1`) against live CLOB orderbooks and diffs saved baselines to flag silent pool cuts or halts.
+  - **Best for:** checking whether a Polymarket LP pool clears `$1/day` and `rewardsMinSize` before quoting.
+  - **Team:** not publicly listed (independent GitHub maintainer `mazhouyi0-hub`).
+  - **Pricing:** free, open source (MIT).
+  - **Phase:** live (v1.0.0).
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
