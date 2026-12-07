@@ -452,6 +452,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Fera Terra](https://feraterra.app/audit)**: Read-only Polymarket `0x` wallet execution audit and local L3 order-book simulator measuring quadratic taker-fee drag and 60-second post-fill adverse selection on resting limit orders.
+  Non-custodial (never connects a wallet, holds keys, or places live orders); includes a free [fee & queue calculator](https://feraterra.app/tools/polymarket-fee-calculator) and [MIT MCP server](https://github.com/FeraTerra/mcp-server-feraterra).
+  - **Best for:** market makers and bot builders checking how much fees and stale-quote pick-offs cost a Polymarket wallet.
+  - **Team:** ChartNest Inc. (per [feraterra.app/terms](https://feraterra.app/terms)); individuals not publicly listed.
+  - **Pricing:** free 250-fill wallet audit, calculator and starter backtest; paid plans from $19 ([pricing](https://feraterra.app/#pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
