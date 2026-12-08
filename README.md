@@ -668,6 +668,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[Pulse Arena](https://zerobox.fastmesh.dev/app/pulse-arena-pool)**: Live Polymarket event odds scanner, quarter-Kelly edge calculator, and interactive multi-leg parlay builder in the browser.
+  Read-only browser tool: no wallet connection, no custody, and no trade execution (links out to Polymarket).
+  - **Best for:** checking live Polymarket odds, quarter-Kelly sizing, and multi-leg parlay payouts in one tab.
+  - **Team:** not publicly listed.
+  - **Pricing:** free live odds & Kelly calculator; optional $9/$19/$49 one-time pro edge pass.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
