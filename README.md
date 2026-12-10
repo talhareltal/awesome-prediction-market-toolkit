@@ -616,6 +616,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live, actively maintained.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
+- **[Predictefy SDK & API](https://github.com/Predictefy/predictefy-sdk)**: Unified prediction-market API, TypeScript/Python SDKs (`@predictefy/sdk`, `predictefy`), CLI, and guardrailed MCP server (`@predictefy/mcp`) normalizing 16 live venues (Polymarket, Kalshi, Novig, Limitless, Opinion, Predict.fun, SX Bet, Hyperliquid, and more) behind one schema and one API key, with L2 order books, cross-venue matching, PM Scanner (arbitrage/middles/+EV), and historical candles.
+  - **Best for:** developers and AI agents who want hosted 16-venue normalization, cross-venue arbitrage/middles scanning, and historical order books without managing per-venue keys.
+  - **Team:** maintained by Predictefy ([docs.predictefy.com](https://docs.predictefy.com)).
+  - **Pricing:** MIT-licensed SDKs/CLI/MCP; hosted API starts with 25,000 free monthly credits at [portal.predictefy.com/keys](https://portal.predictefy.com/keys), paid tiers for bulk/arbitrage/history.
+  - **Phase:** live, actively maintained.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 - **[pykalshi](https://github.com/ArshKA/kalshi-client)**: Unofficial Python client for Kalshi with REST and WebSocket streaming, automatic retries, pandas integration, and typed domain objects for markets, orders, and events.
   - **Best for:** developers building research or trading systems against Kalshi's API in Python.
   - **Team:** community-maintained by GitHub user arshka; explicitly not affiliated with Kalshi.
