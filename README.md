@@ -668,6 +668,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[Kalshi Eye](https://kalshieye.com)**: Recorded order books (every change), trades and settlements for Kalshi, Polymarket and Limitless since October 2026, as daily Parquet files, a REST API and an MCP server.
+  Also records the CF Benchmarks and Chainlink prices many crypto markets settle on. Read-only: it can't place trades.
+  - **Best for:** backtests that need every order book change, on more than one venue.
+  - **Team:** NEOTOMA LLC (Florida), per the site's [terms](https://kalshieye.com/legal/terms/).
+  - **Pricing:** free account with one sample day; Research $79/mo, Full book $149/mo, currently half off ([pricing page](https://kalshieye.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
