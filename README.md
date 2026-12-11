@@ -638,8 +638,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
-- **[outcometick](https://outcometick.com)**: Historical tick data for crypto Up/Down markets on Polymarket and Predict.fun: the Chainlink streams they settle on, order books, trades and outcomes since June 2026.
-  A hosted sandbox replays Python or Node.js strategies against the archive.
+- **[outcometick](https://outcometick.com)**: Historical tick data for crypto Up/Down markets on Polymarket, Predict.fun and Kalshi: the price feeds they settle on (Chainlink; CF Benchmarks for Kalshi), order books, trades and outcomes since June 2026 (Kalshi since December 2026).
+  A hosted sandbox replays Python or Node.js strategies against the archive (Polymarket and Predict.fun).
   - **Best for:** backtesting Polymarket and Predict.fun crypto Up/Down strategies and recomputing settlements from the Chainlink feed.
   - **Team:** not publicly listed.
   - **Pricing:** $10/mo per venue ($18 for both); one-off date ranges and backtest credits sold separately.
