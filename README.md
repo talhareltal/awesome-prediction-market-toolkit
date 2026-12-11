@@ -30,7 +30,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
-| [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
+| [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 9 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 18 |
 | [💸 Leverage, Lending & Yield](#leverage-lending--yield) | borrow against, lever up, or earn yield on positions. | 2 |
 | [☠️ No Longer Maintained](#no-longer-maintained) | tools that used to be here, now dead or abandoned. | 2 |
@@ -459,6 +459,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 <a name="alerts--whale-monitoring"></a>
 
 ## 🐋 Alerts & Whale Monitoring
+
+- **[ProbPing](https://probping.com/)**: Read-only price and probability-move alerts on Polymarket and Kalshi via Telegram, Discord, and email, with a live $5k+ Polymarket whale tape and fee calculator.
+  - **Best for:** monitoring event-price moves, $5k+ Polymarket fills, and Polymarket vs. Kalshi fee-adjusted spreads.
+  - **Team:** Eric Hall (independent builder).
+  - **Pricing:** free tier (3 custom alerts + permanently free Discord bot) and paid Pro/Sharp plans ([pricing](https://probping.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 - **[PolymarketScan](https://polymarketscan.org/)**: Free real-time Polymarket analytics tracking whale trades and top traders.
   Alerts pushed via its @PolyWhaleAlerts feed.
