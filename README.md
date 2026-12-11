@@ -271,6 +271,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** not publicly listed.
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+- **[Slay Money](https://www.slay.money/)**: Trade Yes or No on Polymarket and Hyperliquid HIP-4 markets in one app; when an event is listed on both, Slay compares the two order books before routing your order.
+  Main account: funds stay in wallets you control, and Slay places orders with a trading key you approve that can only place and cancel orders. The trading API uses an API wallet Slay holds and cannot withdraw. 18+.
+  - **Best for:** traders who want Polymarket and HIP-4 order books compared on one ticket, or agents that need a single API for both.
+  - **Team:** not publicly listed.
+  - **Pricing:** free to use; 0.15% per trade (0.135% if invited), buying on Hyperliquid has no fee, Polymarket adds its own fee on most markets.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
