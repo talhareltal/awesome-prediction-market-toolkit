@@ -452,6 +452,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[PerpMeter](https://perpmeter.com/polymarket/)**: Free meter for live Polymarket Bitcoin price markets, showing how profitable Polymarket wallets are positioned on the up and down sides. Read-only, and kept separate from the site perps data.
+  - **Best for:** seeing whether profitable Polymarket wallets lean up or down on live Bitcoin markets.
+  - **Team:** Prafull Joshi.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
