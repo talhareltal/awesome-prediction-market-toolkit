@@ -569,13 +569,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Aug 2026
 
-- **[TickFoundry](https://tickfoundry.com/)**: Archived Polymarket order-book data taken straight off the live socket: every book update, L1 and 25-level L2 depth, and trades since May 11, 2026.
-  Worth knowing: the feeds carry no `condition_id`, so joining scores to books is done by time, not by ID.
+- **[TickFoundry](https://tickfoundry.com/)**: Historical Polymarket order books on every change (top of book plus 10 or 25 levels a side), every trade and on-chain fills, as daily Parquet or CSV files or a REST API; Kalshi and Hyperliquid too.
+  Polymarket books start 21 Feb 2026 and Kalshi books 27 Sep 2026; Kalshi trades go back to June 2021.
   - **Best for:** rebuilding exactly what the order book looked like at any past moment.
   - **Team:** built and run solo, self-disclosed rather than anonymous.
-  - **Pricing:** free tier claims 5 market-days of your choosing, no card required. Paid tiers above that.
+  - **Pricing:** paid, from $29/mo per venue ([pricing](https://tickfoundry.com/pricing)); a sample day downloads with no sign-up.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[PolyOrderbooks](https://polyorderbooks.com)**: Read-only REST API and Python SDK for historical Polymarket crypto markets: prices, volume, liquidity, spreads and L2 order book snapshots.
   Down to 1-second resolution on paid plans, with public [docs](https://docs.polyorderbooks.com).
