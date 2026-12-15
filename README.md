@@ -112,6 +112,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Webin Prediction Market Odds & Arbitrage Gateway](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html)**: Read-only REST API and Streamable HTTP MCP server aggregating Polymarket Gamma, Kalshi v2, and Manifold odds into volume-weighted consensus and cross-venue spreads.
+  Read-only market data only (no custody, wallets, or trade execution); MIT starter scripts in [webin-mcp-starter-kits](https://github.com/webinstudio-plugins/webin-mcp-starter-kits).
+  - **Best for:** developers and AI agents pulling cross-venue Polymarket, Kalshi, and Manifold odds via REST or MCP.
+  - **Team:** Webin Studio, South Korea ([operator & terms](https://webinstudio-plugins.github.io/webin-studio-products/terms.html)).
+  - **Pricing:** free preview & 25-call trial; `$19/mo` Pro or `$0.005`/call x402 ([pricing](https://webinstudio-plugins.github.io/webin-studio-products/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
