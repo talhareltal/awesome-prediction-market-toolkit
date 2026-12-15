@@ -344,6 +344,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[CLOB Radar](https://clobradar.com/)**: Read-only market-making and arbitrage dashboard showing Polymarket liquidity-reward yields, order-book queue position, weather forecast model gaps, and Polymarket-vs-Kalshi price spreads.
+  Never holds keys or places trades; optionally offers a free Pro key if you route Polymarket builder signing through `/api/builder/public-sign` (CLOB Radar charges $0 builder fee and receives Polymarket builder attribution).
+  - **Best for:** checking which Polymarket reward pools pay best, how much volume sits ahead of your quote, and where weather or Kalshi prices diverge.
+  - **Team:** not publicly listed.
+  - **Pricing:** free terminal; Pro $29/mo, credit packs, or pay per call via x402 ([pricing](https://clobradar.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
