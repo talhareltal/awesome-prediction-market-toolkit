@@ -104,6 +104,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Polymarket & Kalshi Odds API (Apify)](https://apify.com/sequined_lacework/polymarket-kalshi-arbitrage)**: Pay-per-use API that returns Polymarket and Kalshi markets in one schema (probability, best bid/ask, top-3 order book depth, 24h volume) and matches the same events across both venues with the price gap in points.
+  Read-only data: it flags gaps where YES on one venue plus NO on the other costs under $0.98, but does not trade; fees and resolution rules differ.
+  - **Best for:** developers and AI agents that need normalized cross-venue odds and depth via API, n8n or MCP.
+  - **Team:** solo developer (sequined_lacework on Apify).
+  - **Pricing:** $0.02 per run + $0.0015 per market returned ([pricing](https://apify.com/sequined_lacework/polymarket-kalshi-arbitrage)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+  
 [↑ Back to top](#top)
 
 ---
@@ -140,7 +148,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   Lets users browse traders and compare public performance data before deciding whom to follow.
   - **Best for:** researching public wallet performance before following or copying a trader.
   - **Team:** Sebastian Legarraga (owner/operator).
-  - **Pricing:** browsing and analytics are free; copied taker orders carry a 0.5% builder fee, with no subscription or performance fee.
+  - **Pricing:** no subscription or performance fee; copied orders carry a builder fee of 1% on taker fills and 0.5% on maker fills (since Oct 2026).
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
@@ -167,6 +175,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free tier (paper and live, limited daily runs); [Pro $20/mo](https://windmill.markets/pricing).
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
+- **[DexTrading](https://dextrading.com/predictions/top-wallets)**: Automatic copy trading of Solana prediction-market wallets, one wallet or a group: a group copy makes a prediction only when the number of its 2–5 wallets you set take the same side before the event starts.
+  Copies run from a predictions wallet DexTrading holds for your account (withdrawable any time); stop loss and take profit are optional, and the free AI Copilot answers questions on open markets and prediction wallets.
+  - **Best for:** copying only the predictions several wallets agree on, instead of every bet one wallet makes.
+  - **Team:** not publicly listed.
+  - **Pricing:** no subscription; 2% per copied prediction plus the market's fee; Copilot free, paid AI pay as you go.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
@@ -175,6 +190,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 <a name="trading-terminals--execution"></a>
 
 ## ⚡ Trading Terminals & Execution
+
+- **[Perpex](https://perpex.co/)**: HIP-4 outcome markets on Hyperliquid. Browse markets, view outcome prices and place orders on web, iOS and Android. Perpex also supports perps, spot and HIP-3 markets.
+  Orders go through an agent key that can trade but cannot withdraw. Perps carry leverage risk.
+  - **Best for:** Hyperliquid traders who want HIP-4 outcome markets on mobile alongside their perp positions.
+  - **Team:** not publicly listed.
+  - **Pricing:** builder fee of up to 0.10%; see [fees](https://perpex.co/fees).
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
 - **[EVDESK](https://evdesk.ai/)**: Trading desk for Kalshi: every open market, the full order book, the fee on both routes (take now or rest a limit order), Kelly sizing, and order placement on Kalshi from your own account.
   Also runs free Kalshi tools: a [fee calculator](https://evdesk.ai/tools/kalshi-fee-calculator), an [odds converter](https://evdesk.ai/tools/kalshi-odds-converter) that shows the after-fee break-even, and a [Kelly and EV calculator](https://evdesk.ai/tools/kelly-ev-calculator).
@@ -638,8 +661,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
-- **[outcometick](https://outcometick.com)**: Historical tick data for crypto Up/Down markets on Polymarket and Predict.fun: the Chainlink streams they settle on, order books, trades and outcomes since June 2026.
-  A hosted sandbox replays Python or Node.js strategies against the archive.
+- **[outcometick](https://outcometick.com)**: Historical tick data for crypto Up/Down markets on Polymarket, Predict.fun and Kalshi: the price feeds they settle on (Chainlink; CF Benchmarks for Kalshi), order books, trades and outcomes since June 2026 (Kalshi since December 2026).
+  A hosted sandbox replays Python or Node.js strategies against the archive (Polymarket and Predict.fun).
   - **Best for:** backtesting Polymarket and Predict.fun crypto Up/Down strategies and recomputing settlements from the Chainlink feed.
   - **Team:** not publicly listed.
   - **Pricing:** $10/mo per venue ($18 for both); one-off date ranges and backtest credits sold separately.
@@ -667,6 +690,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free, no account or wallet needed.
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
+
+- **[Kalshi Eye](https://kalshieye.com)**: Recorded order books (every change), trades and settlements for Kalshi, Polymarket and Limitless since October 2026, as daily Parquet files, a REST API and an MCP server.
+  Also records the CF Benchmarks and Chainlink prices many crypto markets settle on. Read-only: it can't place trades.
+  - **Best for:** backtests that need every order book change, on more than one venue.
+  - **Team:** NEOTOMA LLC (Florida), per the site's [terms](https://kalshieye.com/legal/terms/).
+  - **Pricing:** free account with one sample day; Research $79/mo, Full book $149/mo, currently half off ([pricing page](https://kalshieye.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 - **[Pulse Arena](https://zerobox.fastmesh.dev/app/pulse-arena-pool)**: Live Polymarket event odds scanner, quarter-Kelly edge calculator, and interactive multi-leg parlay builder in the browser.
   Read-only browser tool: no wallet connection, no custody, and no trade execution (links out to Polymarket).
