@@ -757,6 +757,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Libertatem UMA dispute data](https://libertatem.pro/research/polymarket-disputes-moved-oracles/)**: Every UMA dispute on Polymarket questions from 29 Dec 2025 to 13 Dec 2026, read from both UMA oracles on Polygon, with how often a dispute reversed the proposed answer (27.4% overall, also by category) and counts by month.
+  Static snapshot, not a live feed; categories come from a keyword classifier on market titles, so small-sample rates are directional.
+  - **Best for:** base rates on how often a disputed Polymarket proposal gets reversed.
+  - **Team:** Libertatem Security, a smart-contract and resolution-review studio ([about](https://libertatem.pro/)).
+  - **Pricing:** free; CSV/JSON data (CC BY 4.0) and MIT scripts that rebuild every number from Polygon logs.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
