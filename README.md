@@ -120,6 +120,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Prow](https://prowdex.com/predictions)**: Compares prices for matching prediction markets across Polymarket, predict.fun and Hyperliquid. Users can inspect the rules and place orders from their own venue accounts.
+  Users control their wallet keys. Prow cannot withdraw funds. Similar markets may settle differently.
+  - **Best for:** checking prices and settlement rules for one event across venues.
+  - **Team:** not publicly listed.
+  - **Pricing:** Prow charges 0% through Dec 2026, then 1% on trades except on predict.fun. Venue fees may apply.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
