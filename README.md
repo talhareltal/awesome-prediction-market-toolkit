@@ -757,6 +757,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Predictefy SDK & API](https://github.com/Predictefy/predictefy-sdk)**: Hosted prediction-market API with MIT TypeScript/Python SDKs, CLI, and MCP server normalizing 16 venues (Polymarket, Kalshi, Novig, Limitless, Opinion, and more) with order books, history, and cross-venue matching.
+  Non-custodial: users hold their own keys and sign orders client-side; Predictefy cannot withdraw funds, and MCP trading tools stay off by default.
+  - **Best for:** developers and AI agents needing normalized 16-venue data, cross-venue matching, and order-book history from one API.
+  - **Team:** Predictefy Inc. (Delaware, USA; per [terms](https://predictefy.com/terms)).
+  - **Pricing:** MIT SDKs/CLI/MCP; hosted API free tier (25,000 credits/mo), paid plans on [docs pricing](https://docs.predictefy.com/guides/credits/).
+  - **Phase:** live (beta SDK line).
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
