@@ -9,15 +9,15 @@ Maintained by Tal Shmuel Harel: [X](https://x.com/TalHarelTal) · [LinkedIn](htt
 
 A working list of tools for trading, tracking, researching, and financing positions on prediction markets (Polymarket, Kalshi, and others). Each entry covers what it does, what it's best for, who's behind it (where that's actually public), pricing, and phase. Entries are added as they're found. Nothing here is guaranteed to be maintained by its creators, so vet anything you connect a wallet to.
 
-Every tool here gets reviewed monthly to catch dead links, pulled products, and anything that's gone quiet. Flag anything we've missed and we'll get to it.
+Entries are re-checked on a rolling basis, oldest first, to catch dead links, pulled products, and anything that's gone quiet. Each one shows the month it was last reviewed. Flag anything we've missed and we'll get to it.
 
 If this list saves you some digging, a ⭐ on the repo helps more people find it (no pressure either way, the list stays free and open regardless).
 
 ## 📊 At a Glance
 
-| Tools | Categories | Contributors | GitHub views (Sep-Oct) |
+| Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 76 (+9 since last update) | 8 | 37 (+8 since last update) | 1,059 |
+| 90 (+12 since last update) | 8 | 50 (+11 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -25,15 +25,15 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Category | What it covers | Tools |
 |---|---|---|
-| [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 7 |
-| [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 7 |
-| [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
-| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 4 |
-| [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
+| [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 9 |
+| [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 9 |
+| [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 11 |
+| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 6 |
+| [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 17 |
 | [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
-| [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 18 |
+| [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 23 |
 | [💸 Leverage, Lending & Yield](#leverage-lending--yield) | borrow against, lever up, or earn yield on positions. | 2 |
-| [☠️ No Longer Maintained](#no-longer-maintained) | tools that used to be here, now dead or abandoned. | 2 |
+| [☠️ No Longer Maintained](#no-longer-maintained) | tools that used to be here, now dead or abandoned. | 3 |
 
 ---
 
@@ -54,7 +54,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** independent Polyrama team. Young project with little public commit history so far.
   - **Pricing:** free.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Predictefy](https://predictefy.com/)**: Aggregates and normalizes odds and volume across Polymarket, Kalshi, and other venues into one terminal.
   Built for spotting cross-platform arbitrage without juggling multiple tabs.
@@ -62,7 +62,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** bootstrapped, built by "Tafcir" and co-founders (per their own dev.to post). No external funding disclosed.
   - **Pricing:** not publicly listed.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[PredictionHero](https://predictionhero.com/)**: Aggregates live odds across Polymarket, Kalshi, Limitless, Predict.Fun, and Opinion.
   Trending, new, and ending-soon views, plus a "War Index" for markets seeing heavy activity.
@@ -70,7 +70,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** not publicly listed.
   - **Phase:** beta.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Predictions Network](https://www.thebestpredictionmarkets.com/)**: Compares the same outcome across 12 venues side by side, including Polymarket, Kalshi, Limitless and Hyperliquid, and highlights the best price **after fees**.
   Read-only: no wallet connection, no execution. Prices are date-stamped so a quote is never shown as fresher than it is.
@@ -96,6 +96,30 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[Can I Bet In?](https://canibetin.com)**: Free US state-by-state map of where Kalshi, Polymarket, PredictIt, sportsbooks and online casinos are legal (sourced and dated), plus live Kalshi vs Polymarket vs PredictIt price comparison.
+  Prices refresh every 60 seconds. No account required.
+  - **Best for:** US traders checking where they can trade and which venue is cheaper.
+  - **Team:** Felix Trevelyan (solo, UK).
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[Polymarket & Kalshi Odds API (Apify)](https://apify.com/sequined_lacework/polymarket-kalshi-arbitrage)**: Pay-per-use API that returns Polymarket and Kalshi markets in one schema (probability, best bid/ask, top-3 order book depth, 24h volume) and matches the same events across both venues with the price gap in points.
+  Read-only data: it flags gaps where YES on one venue plus NO on the other costs under $0.98, but does not trade; fees and resolution rules differ.
+  - **Best for:** developers and AI agents that need normalized cross-venue odds and depth via API, n8n or MCP.
+  - **Team:** solo developer (sequined_lacework on Apify).
+  - **Pricing:** $0.02 per run + $0.0015 per market returned ([pricing](https://apify.com/sequined_lacework/polymarket-kalshi-arbitrage)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[Webin Prediction Market Odds & Arbitrage Gateway](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html)**: Read-only REST API and Streamable HTTP MCP server aggregating Polymarket Gamma, Kalshi v2, and Manifold odds into volume-weighted consensus and cross-venue spreads.
+  Read-only market data only (no custody, wallets, or trade execution); MIT starter scripts in [webin-mcp-starter-kits](https://github.com/webinstudio-plugins/webin-mcp-starter-kits).
+  - **Best for:** developers and AI agents pulling cross-venue Polymarket, Kalshi, and Manifold odds via REST or MCP.
+  - **Team:** Webin Studio, South Korea ([operator & terms](https://webinstudio-plugins.github.io/webin-studio-products/terms.html)).
+  - **Pricing:** free preview & 25-call trial; `$19/mo` Pro or `$0.005`/call x402 ([pricing](https://webinstudio-plugins.github.io/webin-studio-products/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
@@ -118,7 +142,15 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** free tier, Premium $30/mo.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
+
+- **[PolyTrackers](https://polytrackers.com/)**: Copy [graded Polymarket traders](https://polytrackers.com/polymarket-trader-grade) or test trades with a $10,000 paper wallet. Agents can [compare current sportsbook consensus](https://polytrackers.com/docs/api#sportsbook-gap-scanner) with the Polymarket price for their order size after fees on supported sports markets.
+  Live orders require wallet funding and authorization; encrypted trading credentials are stored and orders signed on the server.
+  - **Best for:** checking a trader’s historical entries with a [copy backtest](https://polytrackers.com/polymarket-trader-grade) that includes fees and slippage.
+  - **Team:** [PolyTrackers LLC](https://polytrackers.com/terms).
+  - **Pricing:** Free; Pro $19/mo; Elite $49/mo; real taker fee 0.25%, maker 0%; venue fees separate.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
 - **[Kreo](https://enter.kreo.app/)**: Telegram- and web-based non-custodial copy-trading tool for Polymarket and Kalshi wallets.
   Sub-3-second execution and insider-flow alerts.
@@ -126,13 +158,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** flat 0.5% fee, no subscription.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Polyfollow](https://www.polyfollow.com/)**: Polymarket trader discovery and copy-trading platform with public wallet profiles, rankings, performance comparisons, risk analysis, and optional automated copying.
   Lets users browse traders and compare public performance data before deciding whom to follow.
   - **Best for:** researching public wallet performance before following or copying a trader.
   - **Team:** Sebastian Legarraga (owner/operator).
-  - **Pricing:** browsing and analytics are free; copied taker orders carry a 0.5% builder fee, with no subscription or performance fee.
+  - **Pricing:** no subscription or performance fee; copied orders carry a builder fee of 1% on taker fills and 0.5% on maker fills (since Oct 2026).
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
@@ -142,7 +174,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed. Young domain flagged low-trust by scanners; self-custodial, but vet before connecting a wallet.
   - **Pricing:** 1% fee on successful trades.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Garnet](https://github.com/AndreySchurko/garnet-polymarket)**: Self-hosted, source-available Polymarket copy-trading engine written in Rust.
   Detects followed wallets' trades three independent ways and mirrors them under per-event exposure caps, a daily loss stop and a killswitch, with a shadow mode that pays live fees.
@@ -160,6 +192,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[DexTrading](https://dextrading.com/predictions/top-wallets)**: Automatic copy trading of Solana prediction-market wallets, one wallet or a group: a group copy makes a prediction only when the number of its 2–5 wallets you set take the same side before the event starts.
+  Copies run from a predictions wallet DexTrading holds for your account (withdrawable any time); stop loss and take profit are optional, and the free AI Copilot answers questions on open markets and prediction wallets.
+  - **Best for:** copying only the predictions several wallets agree on, instead of every bet one wallet makes.
+  - **Team:** not publicly listed.
+  - **Pricing:** no subscription; 2% per copied prediction plus the market's fee; Copilot free, paid AI pay as you go.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
@@ -167,6 +207,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 <a name="trading-terminals--execution"></a>
 
 ## ⚡ Trading Terminals & Execution
+
+- **[Perpex](https://perpex.co/)**: HIP-4 outcome markets on Hyperliquid. Browse markets, view outcome prices and place orders on web, iOS and Android. Perpex also supports perps, spot and HIP-3 markets.
+  Orders go through an agent key that can trade but cannot withdraw. Perps carry leverage risk.
+  - **Best for:** Hyperliquid traders who want HIP-4 outcome markets on mobile alongside their perp positions.
+  - **Team:** not publicly listed.
+  - **Pricing:** builder fee of up to 0.10%; see [fees](https://perpex.co/fees).
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
 - **[EVDESK](https://evdesk.ai/)**: Trading desk for Kalshi: every open market, the full order book, the fee on both routes (take now or rest a limit order), Kelly sizing, and order placement on Kalshi from your own account.
   Also runs free Kalshi tools: a [fee calculator](https://evdesk.ai/tools/kalshi-fee-calculator), an [odds converter](https://evdesk.ai/tools/kalshi-odds-converter) that shows the after-fee break-even, and a [Kelly and EV calculator](https://evdesk.ai/tools/kelly-ev-calculator).
@@ -222,7 +270,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** co-founded by Edward Ridgely (per Finance Magnates and The Defiant); no public funding disclosed.
   - **Pricing:** not publicly listed.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Traderline](https://traderline.com/)**: Free third-party ladder-trading interface with real-time charts and hotkeys.
   Faster order execution on Polymarket and Betfair. Also covers Betfair, not just prediction markets.
@@ -230,15 +278,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** built by Mythical Technologies Lda (Portugal), operating trading software since ~2011 (self-reported).
   - **Pricing:** free.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
-
-- **[Predict Parity](https://predictparity.com/)**: Trade across multiple platforms from one interface while tracking wallet-level PnL.
-  Also tracks win rates and "smart money" wallets on Polymarket and Kalshi.
-  - **Best for:** traders who want execution and wallet tracking in the same tab.
-  - **Team:** not publicly listed (a third-party directory attributes it to "a small New York team," unconfirmed).
-  - **Pricing:** not publicly listed.
-  - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Kairos](https://kairos.trade/)**: Trading terminal and API across Kalshi, Polymarket, Predict.fun and Hyperliquid that merges matching contracts into one order book and routes to the best price.
   Strategy templates, backtesting on recorded books, and REST + WebSocket APIs with a free sandbox.
@@ -246,15 +286,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** founded by ex-Cboe quants; $2.5M raise led by a16z crypto (per a16z crypto and Fortune).
   - **Pricing:** free sandbox, paid tiers not publicly listed.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
-
-- **[Macropredict](https://macropredict.io/)**: Real-money prediction app covering politics, crypto, sports, and more, with combo betting.
-  Stack calls into combos for bigger payouts. $5 minimum per prediction, odds shown in cents, instant cash-out.
-  - **Best for:** casual predictors who want a mobile-first, combo-style betting interface.
-  - **Team:** not publicly listed (self-disclosed builder in community discussion, not independently confirmed).
-  - **Pricing:** free to browse, $5 minimum per prediction.
-  - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[River Markets](https://rivermarkets.com/)**: Prime broker for prediction markets, built for professional trading firms.
   Unified execution and risk management across venues. Institutional-focused, not a retail terminal.
@@ -262,7 +294,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** $8.5M seed round led by Haun Ventures (per River Markets' own X announcement, Aug 2026).
   - **Pricing:** not publicly listed.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
@@ -278,7 +310,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** not publicly listed.
   - **Phase:** pre-launch.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Alphascope](https://www.alphascope.app/)**: AI research workspace aggregating live odds, news-impact analysis, and probability charts.
   Covers Polymarket, Kalshi, Manifold, and Opinion. Portfolio tracking and automated strategies are listed as "coming soon."
@@ -286,7 +318,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** not publicly listed.
   - **Phase:** live (some features coming soon).
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[StrikePing](https://strikeping.com/demo/kalshi-btc)**: Public, timestamped forecasts on Kalshi's 15-minute BTC contracts, graded against Kalshi's official results.
   Shadow validation: no trades or customer contract alerts; Coinbase spot proxy, not the settlement benchmark. Gaps and rate limits remain visible.
@@ -304,6 +336,30 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[HalfPoint](https://halfpoint.tech/prediction-markets)**: Sports data API with a de-vigged, market-implied consensus probability per outcome, and each game's Kalshi market tickers and Polymarket CLOB token ids, to compare a venue's price with the consensus.
+  The Risk plan adds a bet-stop that lets market makers widen or pull quotes around scores. REST, SSE and an MCP server.
+  - **Best for:** checking a Kalshi or Polymarket sports price against a de-vigged market consensus for the same game.
+  - **Team:** HalfPoint (Switzerland).
+  - **Pricing:** from $49/mo after a 7-day trial (card required), or pay per request in USDC via x402 ([pricing](https://halfpoint.tech/pricing)).
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[Precision Algorithms](https://markets.precisionalgorithms.com/)**: Read-only research for selected Kalshi and Polymarket contracts: compares the market price with a model estimate for the same outcome and shows the gap in probability points.
+  No order execution or custody; some contracts have no published estimate, and model estimates can be wrong.
+  - **Best for:** checking the factors behind a gap between a market price and a model probability.
+  - **Team:** Precision Algorithms LLC (Wyoming), per the site's [terms](https://markets.precisionalgorithms.com/terms-of-service).
+  - **Pricing:** a few free contracts daily; Precision+ $29.99/mo, Quant $99.99/mo ([pricing](https://markets.precisionalgorithms.com/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[CLOB Radar](https://clobradar.com/)**: Read-only market-making and arbitrage dashboard showing Polymarket liquidity-reward yields, order-book queue position, weather forecast model gaps, and Polymarket-vs-Kalshi price spreads.
+  Never holds keys or places trades; optionally offers a free Pro key if you route Polymarket builder signing through `/api/builder/public-sign` (CLOB Radar charges $0 builder fee and receives Polymarket builder attribution).
+  - **Best for:** checking which Polymarket reward pools pay best, how much volume sits ahead of your quote, and where weather or Kalshi prices diverge.
+  - **Team:** not publicly listed.
+  - **Pricing:** free terminal; Pro $29/mo, credit packs, or pay per call via x402 ([pricing](https://clobradar.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
@@ -318,7 +374,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** founded by Tre Upshaw. Raised $1.5M backed by Polymarket (per CNBC, June 2026).
   - **Pricing:** not publicly listed.
   - **Phase:** beta.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[Polymarket Analytics](https://polymarketanalytics.com/)**: Searchable database of 1M+ Polymarket traders and markets.
   Trader P&L visualization and custom watchlists, refreshed every 5 minutes.
@@ -326,7 +382,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** not publicly listed.
   - **Phase:** live.
-  - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 - **[PolyScalping](https://polyscalping.org/)**: Free, no-signup Polymarket scanner tracking earnings across LP rewards, maker/taker rebates, referrals, and yield.
   Leaderboards and fee calculators included.
@@ -397,6 +453,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** Pro $19.99/mo, Genius $39.99/mo.
   - **Phase:** Beta.
   - **Added:** Aug 2026 · **Reviewed:** Aug 2026
+
 - **[PolyTracer](https://polytracer.app/)**: Polymarket wallet analyzer that replays every wallet fill by fill from raw Polygon chain data.
   Win rate, ROI and P&L are recomputed rather than read off the displayed figures; 2.6M wallets are indexed and ranked by a 0-100 Copy Score, with win rates broken down per category.
   - **Best for:** checking whether a wallet is actually good before copying it.
@@ -412,6 +469,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free to browse; optional membership $9.99/mo or $79.99/yr for full positions and history. Dataset is free.
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
+
 - **[TrueHold](https://www.truehold.xyz/track/polymarket)**: Portfolio tracker that reads Polymarket positions and P&L from any wallet address and Kalshi positions through read-only API credentials.
   Prediction-market positions sit in one view with crypto wallets and exchange accounts, and an AI agent answers questions from that portfolio's data.
   - **Best for:** seeing a Polymarket or Kalshi book next to the rest of a crypto portfolio.
@@ -435,6 +493,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free lookup and top-100 board; paid tiers from $45/month ([pricing](https://polyrank.app/pricing)).
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[Predict Parity](https://predictparity.com/)**: Wallet tracker for prediction markets: follow any wallet and see each of its trades plotted on the market's price chart.
+  Also tracks win rates and "smart money" wallets on Polymarket and Kalshi.
+  - **Best for:** seeing exactly when a wallet bought or sold relative to the price move.
+  - **Team:** not publicly listed (a third-party directory attributes it to "a small New York team," unconfirmed).
+  - **Pricing:** free sign-up; paid tiers not publicly listed.
+  - **Phase:** live.
+  - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
@@ -622,8 +688,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
-- **[outcometick](https://outcometick.com)**: Historical tick data for crypto Up/Down markets on Polymarket and Predict.fun: the Chainlink streams they settle on, order books, trades and outcomes since June 2026.
-  A hosted sandbox replays Python or Node.js strategies against the archive.
+- **[outcometick](https://outcometick.com)**: Historical tick data for crypto Up/Down markets on Polymarket, Predict.fun and Kalshi: the price feeds they settle on (Chainlink; CF Benchmarks for Kalshi), order books, trades and outcomes since June 2026 (Kalshi since December 2026).
+  A hosted sandbox replays Python or Node.js strategies against the archive (Polymarket and Predict.fun).
   - **Best for:** backtesting Polymarket and Predict.fun crypto Up/Down strategies and recomputing settlements from the Chainlink feed.
   - **Team:** not publicly listed.
   - **Pricing:** $10/mo per venue ($18 for both); one-off date ranges and backtest credits sold separately.
@@ -652,6 +718,45 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
+- **[Kalshi Eye](https://kalshieye.com)**: Recorded order books (every change), trades and settlements for Kalshi, Polymarket and Limitless since October 2026, as daily Parquet files, a REST API and an MCP server.
+  Also records the CF Benchmarks and Chainlink prices many crypto markets settle on. Read-only: it can't place trades.
+  - **Best for:** backtests that need every order book change, on more than one venue.
+  - **Team:** NEOTOMA LLC (Florida), per the site's [terms](https://kalshieye.com/legal/terms/).
+  - **Pricing:** free account with one sample day; Research $79/mo, Full book $149/mo, currently half off ([pricing page](https://kalshieye.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[Pulse Arena](https://zerobox.fastmesh.dev/app/pulse-arena-pool)**: Live Polymarket event odds scanner, quarter-Kelly edge calculator, and interactive multi-leg parlay builder in the browser.
+  Read-only browser tool: no wallet connection, no custody, and no trade execution (links out to Polymarket).
+  - **Best for:** checking live Polymarket odds, quarter-Kelly sizing, and multi-leg parlay payouts in one tab.
+  - **Team:** not publicly listed.
+  - **Pricing:** free live odds & Kelly calculator; optional $9/$19/$49 one-time pro edge pass.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[PaperPicks](https://paperpicks.app/)**: Free iPhone app for paper trading sports, politics, economics and crypto event contracts at live Kalshi prices, on a $100 simulated bankroll, with positions settling when the real markets resolve.
+  Simulated only: nothing is wagered or withdrawable, and paper fills pay no exchange fees, so results run better than real trading would.
+  - **Best for:** practising position sizing on live event-contract prices before funding an exchange account.
+  - **Team:** Omolewa LLC (seller on the [App Store listing](https://apps.apple.com/app/id6755141480)).
+  - **Pricing:** free; optional in-app purchases add simulated paper money, which has no cash value.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check)**: Read-only Python CLI (stdlib only, no wallet or API keys) that audits Polymarket LP reward pools for the `<$1/day` 00:00 UTC payout cliff, `rewardsMinSize` hikes (`scoring=false`), and 72h spread volatility.
+  Computes minimum bankroll (`MINBK$1`) against live CLOB orderbooks and diffs saved baselines to flag silent pool cuts or halts.
+  - **Best for:** checking whether a Polymarket LP pool clears `$1/day` and `rewardsMinSize` before quoting.
+  - **Team:** not publicly listed (independent GitHub maintainer `mazhouyi0-hub`).
+  - **Pricing:** free, open source (MIT).
+  - **Phase:** live (v1.0.0).
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[18btc Odds Board](https://18btc.cc/tool/odds-board)**: Free read-only ladder of Polymarket's daily BTC and ETH above/below markets: implied probability of settling above each price level, current price position and implied median, plus the top 10 crypto events by 24h volume. No signup, no trading entry; data from Polymarket's public Gamma API, refreshed about every 10 minutes.
+  - **Best for:** seeing at a glance what the market is pricing for today's BTC/ETH close before the day starts.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
 - **[Tereno](https://www.tereno.xyz/docs/mcp)**: Pre-trade verification API and hosted MCP server that checks Kalshi and Polymarket settlement rules, early-close clauses, UMA oracle dispute risk, and cross-venue rule differences before a trade.
   Read-only; does not execute trades or estimate outcome probabilities.
   - **Best for:** checking settlement rules and cross-venue rule differences between Kalshi and Polymarket before trading.
@@ -675,6 +780,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** not publicly listed; entry, time-based and liquidation fees, plus the integrator's own fee.
   - **Phase:** live API and SDK (2.5.0); no partner integrations publicly named.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
+
 - **[Gondor](https://gondor.fi)**: Lending against Polymarket positions: use them as collateral and borrow up to 50% of their current value without selling.
   Pre-launch, waitlist only. Interest rates, liquidation rules, custody and audits are not published yet.
   - **Best for:** tracking position-backed borrowing for Polymarket ahead of launch.
@@ -700,6 +806,11 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   Shut down in November 2026 (left here for reference, not as a live recommendation).
   - **Team:** Tal Shmuel Harel, this list's maintainer.
   - **Added:** Aug 2026 · **Removed:** Nov 2026 (project shut down).
+
+- **[Macropredict](https://macropredict.io/)**: Real-money prediction app covering politics, crypto, sports, and more, with combo betting.
+  Site down as of December 2026 (the deployment is paused by its owner); left here for reference, not as a live recommendation.
+  - **Team:** not publicly listed.
+  - **Added:** Aug 2026 · **Removed:** Dec 2026 (site down).
 
 [↑ Back to top](#top)
 
