@@ -30,7 +30,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 11 |
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 6 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 17 |
-| [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
+| [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 9 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 23 |
 | [💸 Leverage, Lending & Yield](#leverage-lending--yield) | borrow against, lever up, or earn yield on positions. | 2 |
 | [☠️ No Longer Maintained](#no-longer-maintained) | tools that used to be here, now dead or abandoned. | 3 |
@@ -579,6 +579,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free public beta until Dec 9, 2026; beta users keep a free lifetime license.
   - **Phase:** public beta.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[ODDS/MATE](https://www.oddsmate.ai/)**: All-in-one AI sports trading agent you text in iMessage.
+  Researches games, finds markets, explains the price and gives a pick with its reasoning; sends whale, volume and price-move alerts and places the trade when you say go.
+  - **Best for:** getting sports research, alerts and trade placement in one text thread instead of an app.
+  - **Team:** ODDSMATE Inc., Los Angeles.
+  - **Pricing:** free to start.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
