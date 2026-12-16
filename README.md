@@ -367,6 +367,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[OpenThomas](https://github.com/PredictionMarketTrader/openthomas)**: Open-source agent that forecasts weather markets itself and trades the gap on Kalshi and Polymarket; published on PyPI as `openthomas`.
+  MIT-licensed and early-stage, with the eval notes from the Prediction Arena benchmark where every frontier model lost money trading autonomously.
+  - **Best for:** weather-market trading where the forecast is the edge.
+  - **Team:** not publicly listed.
+  - **Pricing:** free, MIT-licensed.
+  - **Phase:** live (early-stage).
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
