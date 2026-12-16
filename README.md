@@ -502,6 +502,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
+- **[X-Ray Onchain](https://xrayonchain.com)**: Paste any Polymarket wallet to get a report on its record: PnL, drawdown, a bot-or-human check and a 0 to 100 estimate of skill versus luck, with the score's backtest published.
+  Read-only. The score describes a past record and is not a forecast. Also covers Hyperliquid, Solana and EVM wallets.
+  - **Best for:** checking whether a trader's record looks like skill or luck before you follow it.
+  - **Team:** TrustBlock Ltd. (per [xrayonchain.com/terms](https://xrayonchain.com/terms)).
+  - **Pricing:** free, no sign-up.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
