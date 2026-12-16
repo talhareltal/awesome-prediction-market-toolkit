@@ -360,10 +360,10 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
-- **[PolyOdds AI](https://www.polyoddsai.com)**: AI research estimates on Polymarket markets, with every call graded publicly against market outcomes, with a public accuracy record and paper-trading log open to everyone.
+- **[PolyOdds AI](https://www.polyoddsai.com)**: AI research estimates on Polymarket markets, each graded publicly against the outcome, with a public accuracy record and paper-trading log. Its own record shows it doesn't beat the market price yet.
   - **Best for:** checking a Polymarket price against an AI research estimate with a publicly graded track record.
   - **Team:** not publicly listed.
-  - **Pricing:** free tier; paid from $9/mo.
+  - **Pricing:** free tier; paid from $9/mo ([pricing](https://www.polyoddsai.com/pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
