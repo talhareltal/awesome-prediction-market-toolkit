@@ -324,7 +324,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   Free real-time Telegram alerts with a 6h per-pair cooldown; Pro adds the full signal feed, API and WebSocket.
   - **Best for:** seeing cross-venue gaps as they open without watching several order books.
   - **Team:** not publicly listed.
-  - **Pricing:** free Telegram feed; Pro $19 / 30 days or a weekly plan, crypto prepaid ([pricing](https://dissonance.fi/pricing)).
+  - **Pricing:** free Telegram feed; Pro $19 / 30 days ($9 through Dec) or $24 / 90 days, crypto prepaid ([pricing](https://dissonance.fi/pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
