@@ -437,7 +437,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
 - **[NullClear](https://nullclear.com)**: Polymarket wallet profitability and fee-drag analyzer, 2026 taker fee calculator, and non-custodial pre-trade risk checker.
-  Analytics, leaderboard, calculator, and paper mode require no wallet connection or signing; optional pre-trade risk checks return a signed off-chain pass/block receipt against your spend, fee, and slippage limits without custodying funds or private keys.
+  Analytics, leaderboard, calculator, and paper mode require no wallet connection or signing; optional live-trading guardrails use an off-chain Policy Co-Signer (which only returns signed pass/block receipts against your spend, fee, and slippage limits) and optional scoped Polymarket (`POLY_1271`) session keys that can trade within those limits but cannot withdraw funds, without custodying funds or private keys.
   - **Best for:** checking a Polymarket wallet's net profitability after taker fees and fill delay, and enforcing pre-trade fee and slippage limits.
   - **Team:** Mithqal Alfayez (per [nullclear.com/about](https://nullclear.com/about)).
   - **Pricing:** free analytics, calculator, leaderboard, and paper mode; optional USDC passes from $39/30 days ([pricing](https://nullclear.com/pricing)).
