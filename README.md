@@ -772,6 +772,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Dec 2026
 
+- **[Everything Odds Kalshi Odds Converter](https://everythingodds.com/kalshi-odds-converter)**: Free browser calculator that turns a Kalshi, Polymarket US, Novig or ProphetX price into American odds, before and after that market's trading fee. No account needed.
+  A simpler open-source version is on [GitHub](https://github.com/everythingodds/kalshi-american-odds) (JavaScript, MIT). Results are estimates; the order screen has the final fee.
+  - **Best for:** seeing the American odds you really get once the fee is in.
+  - **Team:** Everything Odds; individuals not publicly listed.
+  - **Pricing:** free; Everything Odds also sells a separate Chrome extension.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
