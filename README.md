@@ -304,6 +304,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
+- **[RivoMarkets](https://rivo.markets/)**: Prediction market terminal for Kalshi, Polymarket, Polymarket US, Gemini and Hyperliquid with a live trade feed, trader records, backtests, copy and data bots, a REST API and a remote MCP server.
+  Rivo stores your venue API or trading keys to place orders in your own account; it cannot withdraw. MCP and API bots trade on paper only.
+  - **Best for:** traders who want cross-venue whale trades and automated bots in one place.
+  - **Team:** ArchiveBridge LLC dba RivoMarkets (see [terms](https://rivo.markets/terms)).
+  - **Pricing:** $12/wk, $25/mo, or Rivo Pro $45/mo; see [pricing](https://rivo.markets/pricing).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
