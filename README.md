@@ -804,6 +804,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Dec 2026
 
+- **[Stork Market Data](https://www.stork.network/market-data)**: Historical tick-level trades and full-depth order-book updates for Kalshi, plus market terms and resolution outcomes.
+  - **Best for:** research and backtests that need full-depth historical Kalshi books and resolution data.
+  - **Team:** Stork Labs, the team behind the Stork oracle ([stork.network](https://www.stork.network/)).
+  - **Pricing:** $250/mo.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
