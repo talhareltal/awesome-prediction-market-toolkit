@@ -359,7 +359,15 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** a few free contracts daily; Precision+ $29.99/mo, Quant $99.99/mo ([pricing](https://markets.precisionalgorithms.com/pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
-
+  - 
+- **[AI Predictor](https://aipredictorai.com/)**: AI-powered analytics for Polymarket, combining model probabilities, wallet activity, capital flows and market news.
+  Read-only platform. No wallet connection required.
+  - **Best for:** researching differences between market prices and model probability estimates.
+  - **Team:** Luiza Yu, founder.
+  - **Pricing:** currently free; no registration required for market analytics.
+  - 
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** pending.
 - **[CLOB Radar](https://clobradar.com/)**: Read-only market-making and arbitrage dashboard showing Polymarket liquidity-reward yields, order-book queue position, weather forecast model gaps, and Polymarket-vs-Kalshi price spreads.
   Never holds keys or places trades; optionally offers a free Pro key if you route Polymarket builder signing through `/api/builder/public-sign` (CLOB Radar charges $0 builder fee and receives Polymarket builder attribution).
   - **Best for:** checking which Polymarket reward pools pay best, how much volume sits ahead of your quote, and where weather or Kalshi prices diverge.
