@@ -533,6 +533,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ## 🐋 Alerts & Whale Monitoring
 
+- **[Poly-Edge & @Mageckindel_bot](https://bgdnkor.github.io/poly-edge/)**: Open-source Polymarket negRisk arbitrage, CLOB order-book VWAP execution verifier, wide-spread scanner, and live weekly whale PnL/trade tracker ([Telegram Bot / Mini App](https://t.me/Mageckindel_bot), [GitHub](https://github.com/bgdnkor/poly-edge)).
+  - **Best for:** verifying whether a multi-outcome arbitrage edge is actually fillable on CLOB books and tracking top weekly whale trades in Telegram or a zero-backend browser scanner.
+  - **Team:** [bgdnkor](https://github.com/bgdnkor) (MIT open-source CLI & MCP server).
+  - **Pricing:** free CLI/web scanner & bot preview; optional $5/7d Pro alerts.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 - **[PolymarketScan](https://polymarketscan.org/)**: Free real-time Polymarket analytics tracking whale trades and top traders.
   Alerts pushed via its @PolyWhaleAlerts feed.
   - **Best for:** getting whale alerts on Twitter instead of buried in an app.
