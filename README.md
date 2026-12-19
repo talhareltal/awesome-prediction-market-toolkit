@@ -804,6 +804,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Dec 2026
 
+- **[OpenAPI Hub](https://openapihub.dev/docs/mcp)**: Read-only REST API and remote MCP server with unified prediction market search, cross-venue spreads, DeFi yields, and multi-chain explorer/RPC routes.
+  Includes a keyless low-rate MCP sandbox (`https://openapihub.dev/mcp`); read-only market data only, never connects a wallet or executes trades.
+  - **Best for:** giving coding and research agents one read-only endpoint to query Polymarket, Kalshi, and spot/perp context together.
+  - **Team:** not publicly listed (independent developer product).
+  - **Pricing:** keyless sandbox and free key (50k req/day) via [get-key](https://openapihub.dev/get-key); Pro $39/mo, Team $149/mo ([pricing](https://openapihub.dev/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
