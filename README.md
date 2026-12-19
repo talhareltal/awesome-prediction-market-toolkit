@@ -804,6 +804,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Dec 2026
 
+- **[ROWNDTECH](https://rowndtech.com)**: Live temperature for 81 airports, updated every minute, with the day's high and low, via REST API and a dashboard.
+  Shows where an airport's temperature is between the official reports that weather markets settle on.
+  - **Best for:** following an airport's temperature minute by minute between official reports.
+  - **Team:** not publicly listed (the submitter is on the ROWNDTECH team).
+  - **Pricing:** paid plans with a 3-day free trial.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
