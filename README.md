@@ -304,6 +304,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Aug 2026 · **Reviewed:** Dec 2026
 
+- **[SettleMath](https://settlemath.app/)**: Live charts, order books, a fair value model and custom alerts for Kalshi's 15-minute and hourly markets, with past windows saved second by second.
+  Read-only on the web. An optional desktop app places your own orders; the Kalshi key stays on your computer and the site never holds it.
+  - **Best for:** watching and reviewing Kalshi's short crypto, index and commodity windows.
+  - **Team:** one independent developer; not affiliated with Kalshi.
+  - **Pricing:** free view 90 seconds behind; live data $44.99 a month or $249 a year ([pricing](https://settlemath.app/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
