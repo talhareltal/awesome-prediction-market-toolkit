@@ -533,6 +533,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev)**: 2026 Polymarket and Hyperliquid tax CSV normalizer covering Polymarket Data API v2 (`SPLIT`/`MERGE`/`REDEEM` plus `$0` expired losing positions) and un-netted dual-column Hyperliquid funding rollups.
+  Read-only, zero signup, zero server storage of trade history; exports Koinly, CoinTracker, Awaken Tax, and raw hourly audit CSVs. Includes an [MIT offline CLI](https://github.com/jimmyhype/polyhype-tax-checker).
+  - **Best for:** avoiding Koinly tier bloat from hourly Hyperliquid funding rows and capturing `$0` Polymarket expirations.
+  - **Team:** Hype Support (`jimmyhype`, independent; contact `jimmywosupport@proton.me`).
+  - **Pricing:** free preview, Koinly tier calculator, and MIT CLI; one-time USDC unlock ($9 / $15 / $29).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
