@@ -628,6 +628,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev)**: Read-only Polygon monitor for Polymarket UMA `ManagedOptimisticOracleV2` proposals, disputes, and settlements plus `$5k+` `ExchangeV3`/`NegRisk_v2` whale fills, with UTF-8 rule decoding and AI summaries.
+  Non-custodial and read-only; never connects a wallet or places trades. Offers a free 15-min delayed web feed, public [RSS feed](https://polyoracle-watch.hype-support.workers.dev/rss.xml), and [MIT n8n starter kit](https://github.com/jimmyhype/polyoracle-watch-alerts).
+  - **Best for:** tracking Polymarket UMA oracle proposals and disputes alongside `$5k+` on-chain whale fills with decoded rules.
+  - **Team:** Hype Support (`jimmyhype`, independent; contact `jimmywosupport@proton.me`).
+  - **Pricing:** free 15-min delayed web dashboard, RSS feed, and MIT templates; 0-delay feed & webhooks $19/mo or $59 lifetime (USDC).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
