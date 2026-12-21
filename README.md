@@ -820,6 +820,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[ParlayAPI contract search](https://github.com/JacobiusMakes/parlay-api-js/releases/tag/event-market-search-v1)**: Read-only Node.js tool that searches Kalshi and Polymarket by phrase and prints each contract’s question, outcome and price fields alongside a status for each venue.
+  A search can return matches from one venue while the other is unavailable. Similar titles can have different settlement rules.
+  - **Best for:** checking what a sports event search actually matched before comparing contracts.
+  - **Team:** [Jacob Galperin](https://parlay-api.com/terms), operating as ParlayAPI.
+  - **Pricing:** free search, no key required. Separate [paid API plans](https://parlay-api.com/pricing) from $5/month.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
