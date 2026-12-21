@@ -538,6 +538,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 ---
 
 <a name="alerts--whale-monitoring"></a>
+- [PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner) - Python CLI and browser scanner ranking Polymarket CLOB liquidity-reward pools by quadratic spread efficiency and competing orderbook depth.
 
 ## 🐋 Alerts & Whale Monitoring
 
