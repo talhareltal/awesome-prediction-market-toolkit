@@ -383,6 +383,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[LazyEdge](https://lazyedge.net/)**: NBA and NFL prediction data: model win probabilities, projected margins and totals, and player prop projections beside the live Kalshi and Polymarket prices, before and during every game.
+  Read only; every prediction is graded in public, misses included ([record](https://lazyedge.net/results)). REST API and an MCP server.
+  - **Best for:** comparing a Kalshi or Polymarket NBA or NFL price with a model probability that has a public graded record.
+  - **Team:** LazyEdge, a subsidiary of Lazy Ventures Inc. ([about](https://lazyedge.net/about)).
+  - **Pricing:** free MCP connector, no key; web plans from $9.99 for 7 days; API $49.99/mo ([pricing](https://lazyedge.net/subscribe)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
