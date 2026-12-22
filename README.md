@@ -208,6 +208,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyBot by Cryptuon](https://github.com/cryptuon/polybot)**: Open-source, self-hosted Python framework for AI-agent trading on Polymarket: market data, strategies that paper-trade by default, and an MCP server where only a human approves real orders.
+  Unrelated to the PolyBot above. Alpha: live trading is blocked until its CLOB V2 migration lands; install from source and keep the API on localhost. You hold your own keys.
+  - **Best for:** testing agent or rule-based strategies on live Polymarket data without risking money.
+  - **Team:** [Cryptuon Research](https://github.com/cryptuon) (community-run open source, no company).
+  - **Pricing:** free, open source (MIT).
+  - **Phase:** beta (the project labels itself alpha; paper trading only for now).
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
