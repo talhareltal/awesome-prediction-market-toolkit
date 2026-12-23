@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[DepthFeed](https://depthfeed.com/)**: API and MCP server with recorded and live order-book depth for Polymarket and Kalshi, for backtesting and liquidity research.
+  Book history starts in January 2026; Kalshi has missing and thin days, [listed by date](https://depthfeed.com/bulk-data). Data only, no order execution.
+  - **Best for:** checking the spread and size a strategy would have met in a past market.
+  - **Team:** VCorp (named in the [terms](https://depthfeed.com/terms)); individuals not publicly listed.
+  - **Pricing:** free tier with 7 days of history; paid from $29/month ([pricing](https://depthfeed.com/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
