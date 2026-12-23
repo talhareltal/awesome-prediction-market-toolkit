@@ -628,6 +628,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[ProbCall](https://probcall.com/)**: Free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets, posted to a Telegram channel, plus a free TradingView indicator.
+  Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on the [public record](https://probcall.com/record), including losses. Informational only.
+  - **Best for:** following free BTC 5-minute Up/Down calls on Telegram and checking them against a public record.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
