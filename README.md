@@ -533,6 +533,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Prediction Terminal](https://predictionterminal.xyz)**: Check trader expertise with Smart Scores, spot signals with Smart Tags, follow smart money, compare odds, track traders, set alerts, and analyze positions, P&L and combos on Polymarket, Kalshi, Hyperliquid and others.
+  Read-only: it does not place trades or hold funds. Kalshi traders are limited to public profiles.
+  - **Best for:** checking how good the traders behind a position are.
+  - **Team:** Egor (Co-founder & CEO), Vlad (Co-founder & CTO).
+  - **Pricing:** free to use today; a paid Pro plan is planned.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
