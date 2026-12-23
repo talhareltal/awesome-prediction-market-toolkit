@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp)**: Read-only MCP server and CLI for Polymarket CLOB V2: live market search, L2 order book inspection, taker fee and breakeven-edge calculation, and a linter for CLOB V1 code that breaks on V2.
+  Needs no API keys or wallet, and cannot place trades.
+  - **Best for:** developers and AI agents checking Polymarket CLOB V2 order books, fees and edge before trading.
+  - **Team:** not publicly listed (open-source repo under QuiXilver777).
+  - **Pricing:** free, open source (MIT).
+  - **Phase:** live (v1.0.0).
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
