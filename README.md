@@ -628,6 +628,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Poly Radar Alerts](https://t.me/ZenoPolyRadarBot)**: Telegram bot that sends Polymarket market-move notifications and also offers an x402 API for programmatic access to the same radar.
+  - **Best for:** following Polymarket market moves from Telegram.
+  - **Team:** not publicly listed.
+  - **Pricing:** not publicly listed.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
