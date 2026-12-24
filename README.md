@@ -773,7 +773,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
-- **[Kalshi Eye](https://kalshieye.com)**: Recorded order books (every change), trades and settlements for Kalshi, Polymarket and Limitless since October 2026, as daily Parquet files, a REST API and an MCP server.
+- **[Kalshi Eye](https://kalshieye.com)**: Recorded order books (every change), top of book and trades for Kalshi, Polymarket and Limitless since October 2026, plus Coinbase, Kraken, CF Benchmarks and Chainlink: 370B+ rows as daily Parquet files, a REST API and an MCP server.
   Also records the CF Benchmarks and Chainlink prices many crypto markets settle on. Read-only: it can't place trades.
   - **Best for:** backtests that need every order book change, on more than one venue.
   - **Team:** NEOTOMA LLC (Florida), per the site's [terms](https://kalshieye.com/legal/terms/).
