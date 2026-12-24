@@ -533,6 +533,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyAudit](https://polyaudit.site)**: Read-only Polymarket wallet auditor that stress-tests copy-trading targets using blind 50/50 out-of-sample splits, +3c slippage, 2026 taker fees, and 10s market tape fill rates.
+  100% read-only with zero custody: no wallet connection, no private keys, and no trade execution; includes a live [copy-trap benchmark](https://polyaudit.site/traps).
+  - **Best for:** filtering out uncopyable Polymarket wallets (thin books, bond-farming, maker-rebate bots) before copying.
+  - **Team:** Ihar Shumski (per [polyaudit.site/terms](https://polyaudit.site/terms)).
+  - **Pricing:** free guest audits and screener; paid passes from $7/7d or $19/mo ([plans](https://polyaudit.site/webapp)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
