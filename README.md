@@ -128,6 +128,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Press Tab](https://presstab.gg)**: Shows Polymarket and Kalshi prices side by side for esports matches (CS2, League of Legends, Valorant, Dota 2), next to live scores and streams, with price history and large-trade tracking.
+  Read-only: no trading or wallet connection. Trade links to Polymarket carry a referral code.
+  - **Best for:** following esports markets on both venues while watching the match.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
