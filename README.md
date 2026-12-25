@@ -533,6 +533,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[polyedge-audit](https://github.com/tibo-official/polyedge-audit)**: Read-only Python 3 stdlib CLI that audits Polymarket Data API v2 wallets for cash-flow conservation, fee-drag sensitivity, single-event concentration, and copy-trading eligibility.
+  Runs locally with no API keys or wallet connection, and publishes a reproducible [200-wallet audit benchmark](https://tibo-official.github.io/reports/polymarket-top200-audit/) (`verify_report.py`).
+  - **Best for:** verifying whether a leaderboard wallet's P&L reconciles and survives taker fees before copy trading.
+  - **Team:** not publicly listed.
+  - **Pricing:** free open-source CLI (MIT) and 200-wallet benchmark; custom 50-wallet CSV packs $49 USDC/USDT ([pricing](https://tibo-official.github.io/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
