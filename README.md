@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Strike Zone](https://strike-zone.apps.grok.bot)**: Free practice-only Windows desktop dashboard for Kalshi, Polymarket US, and OG 5-minute and 15-minute crypto up/down markets, with live odds tracking and a beta practice auto-trader.
+  Practice only: it places no real-money orders, asks for no exchange API keys, connects no wallet and signs no orders.
+  - **Best for:** practising 5- and 15-minute crypto up/down strategies on paper across Kalshi, Polymarket US and OG.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** beta.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
