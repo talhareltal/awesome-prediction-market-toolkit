@@ -391,6 +391,11 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ## 🔍 Wallet & Trader Analytics
 
+- **[QuantEdge 2026 Tax & Bridge Tools](https://bgdnkor.github.io/local-tools/tax-2026.html)**: Client-side Polymarket & Hyperliquid 2026 IRS Form 8949 / Koinly CSV exporter plus a [0-KYC Polygon USDC.e bridge aggregator](https://bgdnkor.github.io/local-tools/bridge.html) (SideShift v2 + deBridge DLN).
+  - **Best for:** year-end 2026 tax exports and direct USDC.e onboarding without CEX/KYC.
+  - **Pricing:** free browser tools (optional $4 offline CLI).
+  - **Added:** Dec 2026
+
 - **[Polysights](https://www.polysights.xyz/)**: Analytics-and-execution platform for Polymarket covering market discovery and insider-wallet detection.
   Includes a trading terminal with API/CLI access.
   - **Best for:** spotting sharp wallets before the price catches up.
