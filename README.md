@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[MatchWire](https://matchwire.win/)**: Hosted API and MCP server that matches the same sports game across Kalshi, Polymarket US, Polymarket International, Predict.fun and SX Bet, keeping each venue's own market ID.
+  Mapping only: it returns no prices or order books, places no orders and holds no funds. An API key is required.
+  - **Best for:** developers who need one ID per game across venues without matching titles themselves.
+  - **Team:** not publicly listed.
+  - **Pricing:** from $99/month; 14-day trial on Starter, card required ([pricing](https://matchwire.win/#pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
