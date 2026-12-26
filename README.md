@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Probline Kalshi Calculator](https://probline.dev/tools/kalshi-calculator)**: Free browser calculator that turns a Kalshi price into American odds and shows the fee, total cost, payout, profit and break-even after fees, for taker or maker orders. No account needed.
+  You type the price in (no live Kalshi prices). Covers one yes/no market held to settlement, not combos or special-rate markets; fee rates link to Kalshi's fee schedule with a check date.
+  - **Best for:** comparing a Kalshi price with a sportsbook's American odds once fees are counted.
+  - **Team:** Probline LLC (per the site footer).
+  - **Pricing:** free calculator; Probline also sells a separate paid sports research membership ([pricing](https://probline.dev/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
