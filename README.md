@@ -628,6 +628,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Polymarket Whale Alert Bot](https://github.com/adityawirawan002/polymarket-whale-alert-bot)**: Open-source MIT Python bot running on GitHub Actions that sends Discord and Telegram alerts for Polymarket whale trades, multi-wallet clusters, and UMA Optimistic Oracle disputes.
+  Read-only alerting with zero dependencies (Python stdlib); does not connect to wallets, hold keys, or execute trades.
+  - **Best for:** self-hosting scheduled Polymarket whale, watched-wallet, and UMA dispute alerts in Discord or Telegram.
+  - **Team:** not publicly listed (independent open-source maintainer on GitHub).
+  - **Pricing:** free, open-source (MIT).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
