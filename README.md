@@ -208,6 +208,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Bot for Kalshi](https://www.botforkalshi.com/)**: Hosted no-code builder that turns a plain-English rule into a bot on your own Kalshi account, with paper mode.
+  Uses your Kalshi API key. Also runs free tools: a [Bitcoin 15-minute tracker](https://www.botforkalshi.com/tools/kalshi-btc-15-minute) and [Kalshi vs Polymarket Bitcoin odds](https://www.botforkalshi.com/tools/kalshi-vs-polymarket-bitcoin-odds).
+  - **Best for:** automating one clear Kalshi rule without writing code.
+  - **Team:** Dave and John.
+  - **Pricing:** tools free; bots $99/mo, no free trial. Kalshi's fees are separate.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
