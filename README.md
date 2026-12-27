@@ -128,6 +128,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[ProbDeck](https://probdeck.com/)**: Free real-time odds screen for Polymarket and Kalshi, with an after-fee +EV and arbitrage scanner and a live whale radar for large trades.
+  Read-only: it links out to the venues to trade and does not place orders or hold funds.
+  - **Best for:** watching Polymarket and Kalshi odds side by side and spotting after-fee cross-venue gaps with no sign-up.
+  - **Team:** not publicly listed.
+  - **Pricing:** free (no account required).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
