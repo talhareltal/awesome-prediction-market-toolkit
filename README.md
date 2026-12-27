@@ -383,6 +383,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyGap by 999 Solutions](https://polygap.999solutions.fr/)**: Desktop app that compares Polymarket odds with probability estimates made by two AI analysts, the second without seeing the odds.
+  Reports include dated sources, objections and limits. Read-only: it places no bets and connects to no Polymarket account. The app is in French.
+  - **Best for:** getting a second, sourced probability estimate to hold up against a Polymarket price.
+  - **Team:** 999 Solutions ([site](https://polygap.999solutions.fr/)).
+  - **Pricing:** €400 one-time ([price](https://polygap.999solutions.fr/#tarif)); analyses run through Claude Code with the user's own Claude plan, billed separately.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
