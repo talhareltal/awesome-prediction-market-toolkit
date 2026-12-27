@@ -208,6 +208,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Polyman](https://www.polyman.fun/)**: Web and Telegram app for copy trading on Polymarket: scores traders from 0 to 100 and copies the ones you pick, each with its own limit.
+  Trades run from a Polygon wallet made for you through Privy, and you can export its key. Copy orders are signed on Polyman's server once you turn copying on. Withdrawals you confirm yourself.
+  - **Best for:** following a few Polymarket traders from a phone, with a cap on each.
+  - **Team:** not publicly listed.
+  - **Pricing:** no subscription; [1% of each trade](https://www.polyman.fun/terms), buys and sells. Polymarket and network fees separate.
+  - **Phase:** live.
+  - **Added:** Jan 2027 · **Reviewed:** Jan 2027
+
 [↑ Back to top](#top)
 
 ---
