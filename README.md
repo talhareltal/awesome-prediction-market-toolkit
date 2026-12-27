@@ -829,9 +829,9 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 - **[Poly-Sim](https://poly-sim.com)**: Free Polymarket and prediction-market tools and education: simulators, mispricing signals, whale tracking, historical patterns and calculators, for people new to prediction markets.
-  - **Best for:** learning prediction markets and checking mispricing signals, whale activity and historical patterns before trading.
-  - **Team:** not publicly listed.
-      - **Pricing:** free.
+- **Best for:** learning prediction markets and checking mispricing signals, whale activity and historical patterns before trading.
+- **Team:** not publicly listed.
+  - **Pricing:** free.
         - **Phase:** live.
           - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
