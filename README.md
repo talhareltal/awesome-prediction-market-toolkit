@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 100 (+22 since last update) | 8 | 60 (+21 since last update) | 1,274 |
+| 101 (+23 since last update) | 8 | 60 (+21 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -827,6 +827,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** calls, calculator and guides free; API and MCP free tier, paid from $5 ([details](https://terrycalls.com/developers)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[Poly-Sim](https://poly-sim.com)**: Free Polymarket and prediction-market tools and education: simulators, mispricing signals, whale tracking, historical patterns and calculators, for people new to prediction markets.
+  - **Best for:** learning prediction markets and checking mispricing signals, whale activity and historical patterns before trading.
+  - **Team:** not publicly listed.
+      - **Pricing:** free.
+        - **Phase:** live.
+          - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
 [↑ Back to top](#top)
 
