@@ -383,6 +383,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[crypto-arb-mcp](https://github.com/R7lab/crypto-arb-mcp)**: Open-source MIT MCP server returning cross-venue implied-probability spreads across Polymarket, Kalshi, and Manifold, plus perp funding and Kimchi spreads.
+  Read-only public market data (no trading or keys); pure Python stdlib over stdio, Streamable HTTP, or Docker.
+  - **Best for:** querying read-only cross-venue prediction-market spreads directly inside MCP agents.
+  - **Team:** [R7lab](https://github.com/R7lab).
+  - **Pricing:** free and open source (MIT).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
