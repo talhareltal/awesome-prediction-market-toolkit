@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[GuessMarket](https://guessmarket.com/)**: Research pages on about 30 questions traded on Polymarket, each with an AI probability estimate made without being given the market price, shown next to Polymarket's price, with sources and key dates.
+  Read-only, no trading. Content is AI-generated and no person checks every fact; no estimate has been scored yet ([record](https://guessmarket.com/record/)).
+  - **Best for:** reading the reasons on both sides of a question and the dates that could change it.
+  - **Team:** HiFriendbot ([terms](https://guessmarket.com/terms/)).
+  - **Pricing:** free, no account.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
