@@ -828,6 +828,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Rule Reader](https://sloppystakes.co/edge/rule-reader)**: Paste a rule or find an open market on Kalshi or Polymarket. Rule Reader pairs each closing deadline with the clause that sets it and flags wording it can’t interpret. Add a second rule to compare them field by field.
+  - **Best for:** checking whether two contracts on the same event close at different times.
+  - **Team:** Sloppy Stakes, the site that publishes it.
+  - **Pricing:** free, no sign-up.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
