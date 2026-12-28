@@ -17,7 +17,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 100 (+22 since last update) | 8 | 60 (+21 since last update) | 1,274 |
+| 101 (+22 since last update) | 8 | 60 (+21 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -28,7 +28,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 9 |
 | [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 9 |
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 11 |
-| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 6 |
+| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 7 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 17 |
 | [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 23 |
@@ -380,6 +380,16 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Best for:** seeing cross-venue gaps as they open without watching several order books.
   - **Team:** not publicly listed.
   - **Pricing:** free Telegram feed; Pro $19 / 30 days ($9 through Dec) or $24 / 90 days, crypto prepaid ([pricing](https://dissonance.fi/pricing)).
+  - **Phase:** live.
+
+
+  
+- **Added:** Dec 2026 · **Reviewed:** Dec 2026
+- **[Flow15m](https://flow15m.com)**: Real-time 15-minute crypto contract terminal comparing Kalshi and Polymarket odds against spot order-flow sweeps and CF Benchmarks 60-second settlement math.
+  Read-only market data and fee calculators: no wallet connection, no custody, and no trade execution.
+  - **Best for:** checking final-60-second settlement averages, quadratic taker fees, and cross-venue lag on 15m BTC, ETH, SOL, XRP, and DOGE markets.
+  - **Team:** not publicly listed.
+  - **Pricing:** free live BTC 15m view and calculators; Pro ($6/week or $19/month after 3-day trial) unlocks all 5 coins and Telegram alerts ([pricing](https://flow15m.com/kalshi-15m-crypto-guide)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
