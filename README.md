@@ -381,10 +381,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Team:** not publicly listed.
   - **Pricing:** free Telegram feed; Pro $19 / 30 days ($9 through Dec) or $24 / 90 days, crypto prepaid ([pricing](https://dissonance.fi/pricing)).
   - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
-
-  
-- **Added:** Dec 2026 · **Reviewed:** Dec 2026
 - **[Flow15m](https://flow15m.com)**: Real-time 15-minute crypto contract terminal comparing Kalshi and Polymarket odds against spot order-flow sweeps and CF Benchmarks 60-second settlement math.
   Read-only market data and fee calculators: no wallet connection, no custody, and no trade execution.
   - **Best for:** checking final-60-second settlement averages, quadratic taker fees, and cross-venue lag on 15m BTC, ETH, SOL, XRP, and DOGE markets.
