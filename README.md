@@ -391,6 +391,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ## 🔍 Wallet & Trader Analytics
 
+   
 - **[Polysights](https://www.polysights.xyz/)**: Analytics-and-execution platform for Polymarket covering market discovery and insider-wallet detection.
   Includes a trading terminal with API/CLI access.
   - **Best for:** spotting sharp wallets before the price catches up.
@@ -532,7 +533,15 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free analytics, calculator, leaderboard, and paper mode; optional USDC passes from $39/30 days ([pricing](https://nullclear.com/pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
-
+  
+- **[Portfin](https://portfin.app)**: Free, read-only portfolio tracker for iOS and Android. Tracks Polymarket positions alongside stocks, ETFs, crypto, and Hyperliquid perpetual futures. No registration required.
+  Local-first; wallet and prediction market data is fetched via Portfin's servers. Uses Firebase and AppsFlyer SDKs.
+  - **Best for:** tracking personal Polymarket positions alongside other investments in one app.
+  - **Team:** Digital CR Inc.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+  
 [↑ Back to top](#top)
 
 ---
