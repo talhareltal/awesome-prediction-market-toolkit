@@ -128,6 +128,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PredSpread](https://diaphano.us/markets/)**: Read-only cross-venue terminal comparing live Polymarket and Kalshi orderbooks, matched entity/timeframe/strike pairs, 24h probability movers, and net executable arbitrage spreads after Kalshi taker fees.
+  Read-only data only (no wallet connection, custody, or trade execution); open JSON feeds, hosted MCP server, and MIT Python starter bot in [predspread-bot-starter](https://github.com/Auren1c/predspread-bot-starter).
+  - **Best for:** developers and traders checking matched Polymarket × Kalshi spreads net of Kalshi quadratic taker fees.
+  - **Team:** Diaphano Data / Aurenic (indie developer team; not publicly named).
+  - **Pricing:** free terminal and 15-row API tier; `$9` 7-day trial, `$29` USDC Pro, or `$0.01`/call x402 ([API & pricing](https://diaphano.us/api/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
