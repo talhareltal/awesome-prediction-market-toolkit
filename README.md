@@ -88,9 +88,9 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Sep 2026 · **Reviewed:** Sep 2026
 
-- **[pdata](https://pdata.world/)**: Read-only aggregator of live odds, 24h volume and price history from 14 venues (including Polymarket, Kalshi and Manifold) in one schema, with similar questions on other venues linked.
-  Free REST API, MCP server, nightly bulk files and read-only Postgres, no key or account. Cross-venue links are made automatically and can pair different questions. Price history is deleted 10 days after a market closes.
-  - **Best for:** reading odds from 14 venues through one schema, without writing a client per venue.
+- **[pdata](https://pdata.world/)**: Read-only aggregator of live odds, 24h volume and results from 14 venues (including Polymarket, Kalshi and Manifold) in one schema, with single trades of four of them as Parquet files.
+  Free REST API, MCP server, nightly files and read-only Postgres. Cross-venue links are made automatically and can pair different questions. Trades reach back to June 2021 (Kalshi) and November 2022 (Polymarket); other venues have prices only.
+  - **Best for:** reading odds from 14 venues, and past trades of Polymarket and Kalshi, through one schema.
   - **Team:** not publicly listed.
   - **Pricing:** free, no key or signup; fair use up to 50 requests a second per IP. Data under CC BY 4.0.
   - **Phase:** live.
