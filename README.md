@@ -533,6 +533,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyDNA](https://polydna.io/)**: Read-only on-chain wallet tracker that traces linked alt wallets behind any Polymarket address to reconcile surface PnL against merged family PnL.
+  Covers Polygon, Base, Arbitrum, BSC, Tron, Solana, Hyperliquid, and Predict.fun; flags cross-wallet opposing hedges and stealth rotations. Analytics only, no trade execution.
+  - **Best for:** checking whether a profitable Polymarket wallet hides losses or opposing hedges across linked alts before copy-trading.
+  - **Team:** not publicly listed (independent builder).
+  - **Pricing:** free tier (3 uncached traces/day, redacted alt addresses); Pro $19/30 days or Lifetime $999 in USDT/USDC ([pricing](https://polydna.io/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
