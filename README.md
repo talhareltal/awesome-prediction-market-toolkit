@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[GribStream](https://gribstream.com/demo/weather-prediction-markets)**: Compare daily high forecasts at Kalshi and Polymarket weather stations in nine US cities. See how the share of ensemble members in each temperature range changes between forecast runs.
+  The [New York example](https://gribstream.com/blog/kalshi-polymarket-weather-forecast-backtest) shows why the station used for settlement matters.
+  - **Best for:** spotting shifts in forecasts near a contract’s temperature cutoff.
+  - **Team:** not publicly listed on the product site.
+  - **Pricing:** free up to 1,200 credits per day, [Pro from $9.90/month](https://gribstream.com/#pricing).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
