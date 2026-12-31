@@ -29,7 +29,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 | [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 9 |
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 11 |
 | [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 6 |
-| [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 17 |
+| [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 18 |
 | [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 23 |
 | [💸 Leverage, Lending & Yield](#leverage-lending--yield) | borrow against, lever up, or earn yield on positions. | 2 |
@@ -530,6 +530,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Best for:** checking a Polymarket wallet's net profitability after taker fees and fill delay, and enforcing pre-trade fee and slippage limits.
   - **Team:** Mithqal Alfayez (per [nullclear.com/about](https://nullclear.com/about)).
   - **Pricing:** free analytics, calculator, leaderboard, and paper mode; optional USDC passes from $39/30 days ([pricing](https://nullclear.com/pricing)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+- **[PredictTax](https://predicttax.top/)**: Browser-local (zero-upload) 2026 U.S. tax reconciler for Kalshi, Polymarket, and Robinhood Event Contracts.
+  Runs FIFO completely in browser RAM, flags Kalshi 1099-INT/MISC overlap and unredeemed `$0.00` expired Polymarket losses, compares Form 8949 vs Section 1256 (Form 6781), and exports TurboTax `.TXF` V042, CSV, and IRS Form 8949/6781 PDFs.
+  - **Best for:** U.S. prediction market traders preparing 2026 tax filings without uploading CSVs to a server or paying recurring crypto-tax subscriptions.
+  - **Team:** independent solo maker (Yuxiaodong).
+  - **Pricing:** free reconciliation + 3-trade `.TXF`/CSV/PDF export test; one-time `$24` Complete / `$49` Pro 2026 pass ([pricing](https://predicttax.top/#pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
