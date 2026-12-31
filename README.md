@@ -128,6 +128,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Pulse402](https://pulse402.com)**: Read-only REST API and MCP server that matches Polymarket and Kalshi markets and returns spreads after taker fees, match confidence and order book depth.
+  Also provides spread history and Polymarket wallet data. It does not place trades or hold funds.
+  - **Best for:** checking cross-venue price differences after fees from code or an AI agent.
+  - **Team:** independent; built by [Pedritos11](https://github.com/Pedritos11).
+  - **Pricing:** free tier (1,000 prediction-market calls/month); Pro $49/mo; or pay per call via x402.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
