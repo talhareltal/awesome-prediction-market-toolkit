@@ -533,6 +533,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[PolyLedger Local](https://github.com/yegen0000/polyledger-local)**: 100% offline browser extension for Edge and Firefox that tracks Polymarket FIFO realized P&L and exports 3-sheet tax Excel (.xlsx), printable PDFs, and CSV locally.
+  Zero wallet connections or cloud uploads; all trade parsing and tax math run strictly in browser memory, with an accompanying free [EV & Kelly calculator](https://yegen0000.github.io/polymarket-ev.html).
+  - **Best for:** exporting Polymarket FIFO tax Excel and PDF reports offline without connecting a wallet.
+  - **Team:** not publicly listed.
+  - **Pricing:** free CSV/TSV export and EV calculator; optional $19 one-time Pro ([pricing](https://yegen0000.github.io/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
