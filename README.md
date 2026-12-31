@@ -828,6 +828,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Olsig Prediction Arena & MCP](https://olsig.io/arena)**: Free, zero-auth zero-lookahead prediction market calibration leaderboard (Brier score, ECE, and Log-Loss across verified Kalshi and Polymarket settled outcomes, with forward-accumulating macro consensus and frontier LLMs), live probability shock radar, and a 22-tool Streamable HTTP / stdio MCP server ([GitHub](https://github.com/jjongguet-org/olsig-mcp)).
+  - **Best for:** auditing prediction market calibration (Brier/ECE) with CC-BY-4.0 CSV/JSON exports or querying macro and market signals from AI agents via keyless MCP.
+  - **Team:** jjongguet-org (independent builder).
+  - **Pricing:** free, zero-ad, zero-affiliate; MCP stdio bridge open source (MIT).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
