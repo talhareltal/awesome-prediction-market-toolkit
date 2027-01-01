@@ -132,6 +132,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ---
 
+- **[PropLine](https://prop-line.com)**: Sports odds API that returns Kalshi, Polymarket and 11 other exchanges beside sportsbook prices for the same game.
+  Sports markets only. Read-only: it does not place orders.
+  - **Best for:** comparing exchange prices with sportsbook prices on sports events.
+  - **Team:** solo founder, Andy Thompson (PropLine LLC).
+  - **Pricing:** free plan; paid from $9/month ([pricing](https://prop-line.com/pricing)).
+  - **Phase:** live.
+  - **Added:** Jan 2027 · **Reviewed:** Jan 2027
+
 <a name="trade-copying--automation"></a>
 
 ## 🤖 Trade Copying & Automation
