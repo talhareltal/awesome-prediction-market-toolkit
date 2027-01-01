@@ -224,9 +224,9 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
-- **[EVDESK](https://evdesk.ai/)**: Trading desk for Kalshi: every open market, the full order book, the fee on both routes (take now or rest a limit order), Kelly sizing, and order placement on Kalshi from your own account.
+- **[EVDESK](https://evdesk.ai/)**: Trading desk for Kalshi that shows how long each resting order has waited, your place in line, large orders across the exchange and its own estimated price, with order placement from your own account.
   Also runs free Kalshi tools: a [fee calculator](https://evdesk.ai/tools/kalshi-fee-calculator), an [odds converter](https://evdesk.ai/tools/kalshi-odds-converter) that shows the after-fee break-even, and a [Kelly and EV calculator](https://evdesk.ai/tools/kelly-ev-calculator).
-  - **Best for:** Kalshi traders who want book depth, the exact fee and position sizing on one screen before they place an order.
+  - **Best for:** Kalshi traders who rest limit orders and want to see how old the orders ahead of them are.
   - **Team:** EVDESK LLC (New Mexico); individuals not publicly listed.
   - **Pricing:** tools free; desk from $149/mo after a three-day trial.
   - **Phase:** live.
