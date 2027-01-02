@@ -628,6 +628,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[WhereWhalesBet](https://wherewhalesbet.com/)**: Read-only investing and market-data dashboards that show large trades, top-trader positions and trader consensus across prediction markets such as Kalshi and Polymarket.
+  The service does not place trades or hold funds.
+  - **Best for:** Following large traders and their positions across several prediction markets.
+  - **Team:** WhereWhalesBet LLC.
+  - **Pricing:** Free public preview; Pro $28/year, Elite $43/year ([pricing](https://wherewhalesbet.com/pricing)).
+  - **Phase:** live
+  - **Added:** Jan 2027 · **Reviewed:** Jan 2027
+
 [↑ Back to top](#top)
 
 ---
