@@ -628,6 +628,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[Xanguard](https://xanguard.tech/b2b/prediction-markets/)**: Real-time Twitter/X WebSocket event stream and REST API for prediction-market news trading, with image OCR, deleted posts, and public hourly latency telemetry ([speed.json](https://xanguard.tech/speed.json)).
+  Read-only data feed (never connects a wallet or holds keys); includes MIT starter code ([polymarket-x-news-sniper](https://github.com/xanguard-tech/polymarket-x-news-sniper)).
+  - **Best for:** triggering Polymarket or Kalshi workflows on breaking X posts with verifiable sub-second delivery.
+  - **Team:** not publicly listed (independent Xanguard team, not affiliated with Polymarket or Kalshi).
+  - **Pricing:** 1 free handle via Telegram; WebSocket from $49/mo (10 handles), REST Data from $149/mo ([pricing](https://xanguard.tech/pricing/)).
+  - **Phase:** live.
+  - **Added:** Jan 2027 · **Reviewed:** Jan 2027
+
 [↑ Back to top](#top)
 
 ---
